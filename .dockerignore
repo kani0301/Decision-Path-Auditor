@@ -1,0 +1,28 @@
+# Dependencies and local caches
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.turbo
+
+# Local build outputs
+dist
+dist-ssr
+*.local
+
+# Version control and editor metadata
+.git
+.gitignore
+.github
+.vscode
+.idea
+.DS_Store
+
+# Sensitive local environment files
+.env
+.env.*
+!.env.example
+
+# Local transient audit files
+data/audit_store.json

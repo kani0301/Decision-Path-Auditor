@@ -1,0 +1,6 @@
+{
+  "name": "Decision Path Auditor",
+  "description": "AI governance and auditability platform capturing observable agent execution paths, tool calls, structured evaluations, and PII-redacted decision trails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

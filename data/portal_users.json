@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "usr_1787074875472_seed",
+      "name": "Senior Compliance Auditor",
+      "email": "auditor@decisionpath.internal",
+      "passwordHash": "3e1508a2593a09c75fae8675442b5499f6269638fd42ee3325d25d77a193867da073b683a6edb7695da6c4b027f9b6e827eef3064eb31ade179e066b688e6fd6",
+      "salt": "5efbd27fc61526a0817afef1259549aa",
+      "role": "AUDITOR",
+      "createdAt": "2026-08-18T17:41:15.560Z"
+    },
+    {
+      "id": "usr_1787074883816_33819710",
+      "name": "Sarah Connor",
+      "email": "sarah@risk-audit.org",
+      "passwordHash": "b25f5c45d56501a0df33bd51e8f12445bada94ff84654bbc9ce2a4064d688a1c2555cee306ccf8696579ba0bb1a04697b0f256cfa9d11c1be42f5e16ab883627",
+      "salt": "6eb1f68cb5eeda7ffe154319535a1c5e",
+      "role": "COMPLIANCE_OFFICER",
+      "createdAt": "2026-08-18T17:41:23.816Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "652d27d64788a6b359fe1d52b801525679d9a28d02318b43126b137c66568818",
+      "userId": "usr_1787074875472_seed",
+      "createdAt": "2026-08-18T17:41:17.742Z",
+      "expiresAt": "2026-08-25T17:41:17.742Z"
+    }
+  ]
+}
